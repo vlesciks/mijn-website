@@ -1,0 +1,76 @@
+/* PAGINA ACHTERGROND */
+body {
+    background-color: #dcdcdc; /* grijze achtergrond */
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* CONTAINER (alles in body centreren) */
+.container {
+    max-width: 900px;
+    margin: 0 auto; / horizontal centreren */
+    background-color: white;
+}
+/* HEADER */
+header {
+    background-color: #333;
+    padding: 10px;
+}
+/* MENU */
+nav {
+    display: flex; 
+    gap: 10px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    background-color: #555;
+    border-radius: 5px;
+}
+/* MAIN */
+main {
+    padding: 10px;
+}
+/* FOOTER */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+/* AFBEELDING */
+img {
+    width: 200px;
+    border-radius: 10px;
+}
+/* TABEL */
+table {
+    width: 100%
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+}
+th {
+    background-color: #ddd;
+}
+/* FORMULIER */
+form {
+    max-width: 400px;
+}
+input, textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+}
+button {
+    background-color: #555;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: green;
+}
